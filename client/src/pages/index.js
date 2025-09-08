@@ -1,0 +1,6 @@
+export { Home } from './Home'
+export { MyCourses } from './MyCourses'
+export { Registration } from './Registration'
+export { Login } from './Login'
+export { CreateCourse } from './CreateCourse'
+export { CourseDetails } from './CourseDetails'

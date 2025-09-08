@@ -1,0 +1,65 @@
+.root {
+  width: 450px;
+  padding: 60px 50px;
+  background: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(22, 33, 62, 0.95) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  border-radius: 24px;
+  margin: 80px auto;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  position: relative;
+  overflow: hidden;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #00ff88, #00ccff, #ff6b9d);
+  }
+}
+
+.field {
+  margin-bottom: 25px !important;
+  
+  .MuiOutlinedInput-root {
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+    
+    &:hover {
+      border-color: rgba(0, 255, 136, 0.5);
+    }
+    
+    &.Mui-focused {
+      border-color: #00ff88;
+      box-shadow: 0 0 0 2px rgba(0, 255, 136, 0.2);
+    }
+  }
+  
+  .MuiInputLabel-root {
+    color: #b0b0b0;
+    
+    &.Mui-focused {
+      color: #00ff88;
+    }
+  }
+  
+  .MuiOutlinedInput-input {
+    color: #ffffff;
+  }
+}
+
+.title {
+  text-align: center !important;
+  font-weight: 800 !important;
+  margin-bottom: 40px !important;
+  font-size: 32px !important;
+  background: linear-gradient(45deg, #00ff88, #00ccff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

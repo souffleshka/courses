@@ -1,0 +1,125 @@
+.root {
+	background: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(22, 33, 62, 0.95) 100%);
+	backdrop-filter: blur(20px);
+	border-bottom: 1px solid rgba(0, 255, 136, 0.2);
+	padding: 15px 0;
+	margin-bottom: 40px;
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.inner {
+	display: flex;
+	height: 80px;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.logo {
+	color: #ffffff;
+	font-family: 'Inter', sans-serif;
+	display: flex;
+	font-size: 28px;
+	align-items: center;
+	font-weight: 800;
+	line-height: 1;
+	text-transform: none;
+	letter-spacing: -0.5px;
+	padding: 0 20px;
+	text-decoration: none;
+	background: linear-gradient(45deg, #00ff88, #00ccff);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	position: relative;
+	
+	&::after {
+		content: '';
+		position: absolute;
+		bottom: -5px;
+		left: 0;
+		width: 100%;
+		height: 2px;
+		background: linear-gradient(45deg, #00ff88, #00ccff);
+		border-radius: 1px;
+		opacity: 0;
+		transition: opacity 0.3s ease;
+	}
+	
+	&:hover::after {
+		opacity: 1;
+	}
+}
+
+.buttons {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	margin: 0 20px;
+	
+	button {
+		position: relative;
+		padding: 12px 24px;
+		border: none;
+		border-radius: 12px;
+		font-weight: 600;
+		font-size: 14px;
+		cursor: pointer;
+		transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+		overflow: hidden;
+		text-decoration: none;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-width: 120px;
+		height: 48px;
+		
+		&::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: -100%;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+			transition: left 0.5s;
+		}
+		
+		&:hover::before {
+			left: 100%;
+		}
+	}
+	
+	.enter_but,
+	.logout_but {
+		background: rgba(255, 255, 255, 0.1);
+		color: #ffffff;
+		border: 1px solid rgba(255, 255, 255, 0.2);
+		
+		&:hover {
+			background: rgba(255, 255, 255, 0.2);
+			border-color: rgba(255, 255, 255, 0.4);
+			transform: translateY(-2px);
+			box-shadow: 0 8px 25px rgba(255, 255, 255, 0.1);
+		}
+	}
+	
+	.account_but,
+	.post_but {
+		background: linear-gradient(45deg, #00ff88, #00ccff);
+		color: #000000;
+		font-weight: 700;
+		
+		&:hover {
+			background: linear-gradient(45deg, #00cc6a, #0099cc);
+			transform: translateY(-2px);
+			box-shadow: 0 8px 25px rgba(0, 255, 136, 0.4);
+		}
+	}
+	
+	a {
+		text-decoration: none;
+	}
+}

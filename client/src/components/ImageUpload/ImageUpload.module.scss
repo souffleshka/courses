@@ -1,0 +1,45 @@
+.uploadArea {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    border-color: #1976d2;
+    background-color: #f5f5f5;
+  }
+  
+  &.dragActive {
+    border-color: #1976d2;
+    background-color: #e3f2fd;
+  }
+}
+
+.uploadIcon {
+  font-size: 48px;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.uploadText {
+  margin-bottom: 8px;
+}
+
+.uploadSubtext {
+  color: #666;
+  font-size: 14px;
+}
+
+.previewImage {
+  max-width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.removeButton {
+  margin-top: 10px;
+}
